@@ -107,6 +107,3 @@ Genome files, FASTQ data and generated results are not part of the repository.
 3. A bisulfite-aware aligner, built in stages: exact matches, C-to-T conversion on both strands, mismatches, handling of ambiguous reads, indels, seed-and-extend.
 4. Methylation calling and per-CpG summaries.
 
-## License
-
-No license has been chosen yet, so all rights are reserved by default. Add a `LICENSE` file if you want others to be able to reuse the code.
